@@ -18,21 +18,22 @@ class Solution {
         List<List<Integer>> list= new ArrayList<>();
 
         Queue<TreeNode> q= new LinkedList<>();
-
-        if(root==null){
+        if(root == null){
             return list;
         }
-        
         q.offer(root);
+        
         int count=0;
+
         while(!q.isEmpty()){
             int size=q.size();
             List<Integer> level= new ArrayList<>();
             for(int i=0;i<size;i++){
-                TreeNode node = q.remove();
+                TreeNode node= q.remove();
                 level.add(node.val);
-                
-                if(node.left != null){
+
+
+                if(node.left !=null){
                     q.offer(node.left);
 
                 }
