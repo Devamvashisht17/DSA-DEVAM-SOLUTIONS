@@ -128,6 +128,7 @@ A collection of LeetCode questions to ace the coding interview! (https://github.
 | [3227-vowels-game-in-a-string](https://github.com/Devamvashisht17/DSA-DEVAM-SOLUTIONS/tree/master/3227-vowels-game-in-a-string) |
 | [3498-reverse-degree-of-a-string](https://github.com/Devamvashisht17/DSA-DEVAM-SOLUTIONS/tree/master/3498-reverse-degree-of-a-string) |
 | [3798-largest-even-number](https://github.com/Devamvashisht17/DSA-DEVAM-SOLUTIONS/tree/master/3798-largest-even-number) |
+| [3884-first-matching-character-from-both-ends](https://github.com/Devamvashisht17/DSA-DEVAM-SOLUTIONS/tree/master/3884-first-matching-character-from-both-ends) |
 | [3894-traffic-signal-color](https://github.com/Devamvashisht17/DSA-DEVAM-SOLUTIONS/tree/master/3894-traffic-signal-color) |
 ## Array
 |  |
@@ -664,6 +665,7 @@ A collection of LeetCode questions to ace the coding interview! (https://github.
 | [2095-delete-the-middle-node-of-a-linked-list](https://github.com/Devamvashisht17/DSA-DEVAM-SOLUTIONS/tree/master/2095-delete-the-middle-node-of-a-linked-list) |
 | [2149-rearrange-array-elements-by-sign](https://github.com/Devamvashisht17/DSA-DEVAM-SOLUTIONS/tree/master/2149-rearrange-array-elements-by-sign) |
 | [2540-minimum-common-value](https://github.com/Devamvashisht17/DSA-DEVAM-SOLUTIONS/tree/master/2540-minimum-common-value) |
+| [3884-first-matching-character-from-both-ends](https://github.com/Devamvashisht17/DSA-DEVAM-SOLUTIONS/tree/master/3884-first-matching-character-from-both-ends) |
 | [3936-minimum-swaps-to-move-zeros-to-end](https://github.com/Devamvashisht17/DSA-DEVAM-SOLUTIONS/tree/master/3936-minimum-swaps-to-move-zeros-to-end) |
 ## Prefix Sum
 |  |
