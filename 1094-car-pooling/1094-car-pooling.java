@@ -2,10 +2,10 @@ class Solution {
     public boolean carPooling(int[][] trips, int capacity) {
         int [] diff= new int[1001];
 
-        for(int [] trip: trips){
-            int person= trip[0];
+        for(int []trip: trips){
+            int person=trip[0];
             int from=trip[1];
-            int to= trip[2];
+            int to=trip[2];
 
             diff[from]+=person;
             diff[to]-=person;
@@ -18,7 +18,7 @@ class Solution {
                     return false;
                 }
             }
-        }
+        } 
         return true;
     }
 }
