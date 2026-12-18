@@ -3,15 +3,20 @@ class Solution {
         Arrays.sort(g);
         Arrays.sort(s);
 
-        int cookies=0;
-        int child=0;
+        int n= g.length;
+        int m= s.length;
 
-        while(child< g.length && cookies< s.length){
-            if(g[child] <=s[cookies]){
+        int child=0;
+        int cookie=0;
+
+        int count=0;
+        while(child < n && cookie<m){
+            if(g[child] <= s[cookie]){
                 child++;
+                count++;
             }
-            cookies++;
+            cookie++;
         }
-        return child;
+        return count;
     }
 }
