@@ -6,7 +6,7 @@ class Solution {
             if(i>maxindex){
                 return false;
             }
-            maxindex= Math.max(maxindex, i+nums[i]);
+            maxindex= Math.max(maxindex, i +nums[i]);
         }
         return true;
     }
