@@ -11,11 +11,11 @@
  */
 public class Solution {
     public ListNode getIntersectionNode(ListNode headA, ListNode headB) {
-        while(headA ==null || headB==null){
+        if(headA == null || headB == null){
             return null;
         }
-        ListNode a= headA;
-        ListNode b= headB;
+        ListNode a = headA;
+        ListNode b = headB;
 
         while(a!=b){
             if(a==null){
